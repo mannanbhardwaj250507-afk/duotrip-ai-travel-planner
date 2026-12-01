@@ -1,0 +1,6 @@
+{
+  "name": "DuoTrip",
+  "description": "Two Minds. Different Dreams. One Journey. Collaborative travel-planning platform that blends two travellers' preferences with Travel DNA, Smart Compromise Engine, and Fairness Meter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
